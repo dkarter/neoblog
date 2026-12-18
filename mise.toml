@@ -1,4 +1,10 @@
 [tools]
+arbitre = "3.1.0"
 bun = "latest"
 dprint = "latest"
+hk = "2.17.0"
 node = "22"
+shellcheck = "0.12.0"
+
+[hooks]
+postinstall = "hk install --mise"
